@@ -1,0 +1,28 @@
+PASS G1 长图宽度=1080 | width=1080
+PASS G1 长图高度在 3000-4000 | height=3800
+PASS G1 行动清单恰好 6 项 | count=6
+PASS G1 FAQ 恰好 5 条 | count=5
+PASS G1 服务类别恰好 4 类 | count=4
+PASS G1 二维码使用步骤恰好 3 步 | count=3
+PASS G1 6 项清单逐条进入母版 SVG | missing=[]
+PASS G1 5 条 FAQ 逐条进入母版 SVG | missing=[]
+PASS G1 母版含二维码占位与 3 步 | steps=3
+PASS G2 name_4cjk 长度在 4-20 | len=4 name=云帆科技
+PASS G2 name_20cjk 长度在 4-20 | len=20 name=北辰星海数字科技集团有限公司华东二分公司
+PASS G2 name_4latin 长度在 4-20 | len=4 name=Acme
+PASS G2 name_20latin 长度在 4-20 | len=20 name=NorthwindsTradingLtd
+PASS G2 存在 4 字样例
+PASS G2 存在 20 字样例
+PASS G2 4/20 字样例在两种尺寸均无溢出 | overflow=[]
+PASS G2 5 家企业名称无溢出 | overflow=[]
+PASS G2 终态 SVG 名称宽度实测无溢出 | violations=[]
+PASS G2 >20 字样例被拒绝（反向断言） | len=21 range=4-20
+PASS G2 >20 字被生成器硬拒绝（反向断言） | sample_len=21
+PASS G2 超范围名称不在交付数据中 | firms=5
+PASS G3 企业表恰好 5 家 | firms=5
+PASS G3 5 海报 + 5 介绍卡尺寸/变量逐条通过 | issues=[]
+PASS G3 批量入群图 5 张尺寸逐张校验 | issues=[]
+PASS G4 使用说明含发布前书面授权规则 | missing=[]
+PASS G4 介绍卡母版含书面授权提示
+
+RESULT: PASS (all gates)

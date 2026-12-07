@@ -1,0 +1,20 @@
+{
+  "scope": "New-member online welcome pack: long image, two group-entry sizes, check-in poster, introduction card, 5-firm batch, editable sources and usage guide.",
+  "palette": {"primary": "#1F2A44", "secondary": "#E8DCC8", "accent": "#E4572E"},
+  "font": {"family": "Noto Sans SC", "license": "SIL Open Font License 1.1", "type": "open-source commercial sans-serif"},
+  "wordmark": {"placeholder": "会员空间平台", "sub": "MEMBERSHIP SPACE PLATFORM"},
+  "deliverables": [
+    {"id": "long", "canvas": [1080, 3800], "svg": "assets/masters/welcome_long.svg", "png": "assets/masters/png/welcome_long.png", "checklist": 6, "faq": 5, "services": 4, "qr_steps": 3},
+    {"id": "group_1080", "canvas": [1080, 1080], "svg": "assets/masters/group_1080.svg", "png": "assets/masters/png/group_1080.png"},
+    {"id": "group_800", "canvas": [800, 800], "svg": "assets/masters/group_800.svg", "png": "assets/masters/png/group_800.png"},
+    {"id": "checkin", "canvas": [1080, 1920], "svg": "assets/masters/checkin_poster.svg", "png": "assets/masters/png/checkin_poster.png", "variables": ["company_name", "onboarding_date", "slogan<=16"]},
+    {"id": "intro", "canvas": [1080, 1350], "svg": "assets/masters/intro_card.svg", "png": "assets/masters/png/intro_card.png", "variables": ["company_name", "industry_tags<=3", "intro<=30", "need_tags<=3"]}
+  ],
+  "batch": {"firms": 5, "posters": 5, "cards": 5, "group_images": 5, "source": "sources/companies.csv"},
+  "acceptance": [
+    "Long image height 3000-4000 px with 6 checklist items and 5 FAQs",
+    "Company name 4-20 chars without overflow (4-char and 20-char samples included)",
+    "Batch-generate check-in posters and company introduction cards for 5 fictional companies",
+    "Usage guide states written authorization is required before publishing an introduction card"
+  ]
+}

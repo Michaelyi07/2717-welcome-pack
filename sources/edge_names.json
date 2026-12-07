@@ -1,0 +1,10 @@
+{
+  "samples": [
+    {"id": "name_4cjk", "name": "云帆科技", "note": "4 Chinese characters"},
+    {"id": "name_20cjk", "name": "北辰星海数字科技集团有限公司华东二分公司", "note": "20 Chinese characters"},
+    {"id": "name_4latin", "name": "Acme", "note": "4 Latin characters"},
+    {"id": "name_20latin", "name": "NorthwindsTradingLtd", "note": "20 Latin characters"}
+  ],
+  "reject_over20": "北辰星海数字科技集团有限公司华东第二分公司",
+  "valid_range": [4, 20]
+}

@@ -1,0 +1,325 @@
+{
+  "font": "Noto Sans SC",
+  "generated_by": "tools/generate.py",
+  "edge": {
+    "name_4cjk": {
+      "group_1080": {
+        "size": 92,
+        "width": 368,
+        "bbox_h": 133,
+        "overflow": 0,
+        "max_width": 820,
+        "text": "云帆科技"
+      },
+      "group_800": {
+        "size": 70,
+        "width": 280,
+        "bbox_h": 101,
+        "overflow": 0,
+        "max_width": 610,
+        "text": "云帆科技"
+      }
+    },
+    "name_20cjk": {
+      "group_1080": {
+        "size": 40,
+        "width": 800,
+        "bbox_h": 58,
+        "overflow": 0,
+        "max_width": 820,
+        "text": "北辰星海数字科技集团有限公司华东二分公司"
+      },
+      "group_800": {
+        "size": 30,
+        "width": 600,
+        "bbox_h": 44,
+        "overflow": 0,
+        "max_width": 610,
+        "text": "北辰星海数字科技集团有限公司华东二分公司"
+      }
+    },
+    "name_4latin": {
+      "group_1080": {
+        "size": 92,
+        "width": 239.03,
+        "bbox_h": 133,
+        "overflow": 0,
+        "max_width": 820,
+        "text": "Acme"
+      },
+      "group_800": {
+        "size": 70,
+        "width": 181.88,
+        "bbox_h": 101,
+        "overflow": 0,
+        "max_width": 610,
+        "text": "Acme"
+      }
+    },
+    "name_20latin": {
+      "group_1080": {
+        "size": 78,
+        "width": 817.42,
+        "bbox_h": 112,
+        "overflow": 0,
+        "max_width": 820,
+        "text": "NorthwindsTradingLtd"
+      },
+      "group_800": {
+        "size": 58,
+        "width": 607.83,
+        "bbox_h": 84,
+        "overflow": 0,
+        "max_width": 610,
+        "text": "NorthwindsTradingLtd"
+      }
+    }
+  },
+  "batch": {
+    "01": {
+      "name": "云帆科技",
+      "poster": {
+        "name_fit": {
+          "size": 96,
+          "width": 384,
+          "bbox_h": 139,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "云帆科技"
+        },
+        "slogan_fit": {
+          "size": 62,
+          "width": 434,
+          "bbox_h": 90,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "让数据驱动制造"
+        }
+      },
+      "card": {
+        "name_fit": {
+          "size": 80,
+          "width": 320,
+          "bbox_h": 116,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "云帆科技"
+        },
+        "intro_fit": {
+          "size": 36,
+          "width": 468,
+          "bbox_h": 52,
+          "overflow": 0,
+          "max_width": 860,
+          "text": "为制造企业搭建轻量数据中台"
+        }
+      },
+      "group1080_fit": {
+        "size": 92,
+        "width": 368,
+        "bbox_h": 133,
+        "overflow": 0,
+        "max_width": 820,
+        "text": "云帆科技"
+      }
+    },
+    "02": {
+      "name": "北辰物流",
+      "poster": {
+        "name_fit": {
+          "size": 96,
+          "width": 384,
+          "bbox_h": 139,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "北辰物流"
+        },
+        "slogan_fit": {
+          "size": 62,
+          "width": 372,
+          "bbox_h": 90,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "连接每一公里"
+        }
+      },
+      "card": {
+        "name_fit": {
+          "size": 80,
+          "width": 320,
+          "bbox_h": 116,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "北辰物流"
+        },
+        "intro_fit": {
+          "size": 36,
+          "width": 396,
+          "bbox_h": 52,
+          "overflow": 0,
+          "max_width": 860,
+          "text": "提供区域仓配一体化服务"
+        }
+      },
+      "group1080_fit": {
+        "size": 92,
+        "width": 368,
+        "bbox_h": 133,
+        "overflow": 0,
+        "max_width": 820,
+        "text": "北辰物流"
+      }
+    },
+    "03": {
+      "name": "青禾生物",
+      "poster": {
+        "name_fit": {
+          "size": 96,
+          "width": 384,
+          "bbox_h": 139,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "青禾生物"
+        },
+        "slogan_fit": {
+          "size": 62,
+          "width": 372,
+          "bbox_h": 90,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "守护舌尖安全"
+        }
+      },
+      "card": {
+        "name_fit": {
+          "size": 80,
+          "width": 320,
+          "bbox_h": 116,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "青禾生物"
+        },
+        "intro_fit": {
+          "size": 36,
+          "width": 360,
+          "bbox_h": 52,
+          "overflow": 0,
+          "max_width": 860,
+          "text": "专注食品安全快速检测"
+        }
+      },
+      "group1080_fit": {
+        "size": 92,
+        "width": 368,
+        "bbox_h": 133,
+        "overflow": 0,
+        "max_width": 820,
+        "text": "青禾生物"
+      }
+    },
+    "04": {
+      "name": "山湖传媒",
+      "poster": {
+        "name_fit": {
+          "size": 96,
+          "width": 384,
+          "bbox_h": 139,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "山湖传媒"
+        },
+        "slogan_fit": {
+          "size": 62,
+          "width": 372,
+          "bbox_h": 90,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "讲好品牌故事"
+        }
+      },
+      "card": {
+        "name_fit": {
+          "size": 80,
+          "width": 320,
+          "bbox_h": 116,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "山湖传媒"
+        },
+        "intro_fit": {
+          "size": 36,
+          "width": 396,
+          "bbox_h": 52,
+          "overflow": 0,
+          "max_width": 860,
+          "text": "服务中小品牌的内容增长"
+        }
+      },
+      "group1080_fit": {
+        "size": 92,
+        "width": 368,
+        "bbox_h": 133,
+        "overflow": 0,
+        "max_width": 820,
+        "text": "山湖传媒"
+      }
+    },
+    "05": {
+      "name": "丹枫咨询",
+      "poster": {
+        "name_fit": {
+          "size": 96,
+          "width": 384,
+          "bbox_h": 139,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "丹枫咨询"
+        },
+        "slogan_fit": {
+          "size": 62,
+          "width": 310,
+          "bbox_h": 90,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "与成长同行"
+        }
+      },
+      "card": {
+        "name_fit": {
+          "size": 80,
+          "width": 320,
+          "bbox_h": 116,
+          "overflow": 0,
+          "max_width": 900,
+          "text": "丹枫咨询"
+        },
+        "intro_fit": {
+          "size": 36,
+          "width": 432,
+          "bbox_h": 52,
+          "overflow": 0,
+          "max_width": 860,
+          "text": "为成长型企业提供组织咨询"
+        }
+      },
+      "group1080_fit": {
+        "size": 92,
+        "width": 368,
+        "bbox_h": 133,
+        "overflow": 0,
+        "max_width": 820,
+        "text": "丹枫咨询"
+      }
+    }
+  },
+  "masters": {
+    "welcome_long": {
+      "width": 1080,
+      "height": 3800,
+      "checklist": 6,
+      "faq": 5,
+      "services": 4,
+      "qr_steps": 3
+    }
+  }
+}
